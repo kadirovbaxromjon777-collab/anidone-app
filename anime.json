@@ -408,6 +408,18 @@
   "title": "Yozakura oilasi",
   "eps": 40,
   "ep": 40,
+  "seasons": [
+   27,
+   13
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   27,
+   13
+  ],
   "genres": [
    "Jangari"
   ]
@@ -417,6 +429,18 @@
   "title": "Oy Sayohati",
   "eps": 37,
   "ep": 37,
+  "seasons": [
+   12,
+   25
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   12,
+   25
+  ],
   "genres": [
    "Isekai"
   ],
@@ -460,8 +484,20 @@
  {
   "id": 573,
   "title": "AoAshi",
-  "eps": 26,
+  "eps": 48,
   "ep": 26,
+  "seasons": [
+   24,
+   24
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   24,
+   2
+  ],
   "genres": [
    "Sport"
   ],
@@ -521,6 +557,18 @@
   "title": "Ruxshunos",
   "eps": 151,
   "ep": 46,
+  "seasons": [
+   23,
+   23
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   23,
+   23
+  ],
   "genres": [
    "Detektiv"
   ],
@@ -674,8 +722,26 @@
  {
   "id": 114,
   "title": "Tokio qasoskorlari",
-  "eps": 56,
+  "eps": 63,
   "ep": 56,
+  "seasons": [
+   24,
+   13,
+   13,
+   13
+  ],
+  "snum": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sup": [
+   24,
+   13,
+   13,
+   6
+  ],
   "genres": [
    "Jangari"
   ],
@@ -719,8 +785,20 @@
  {
   "id": 543,
   "title": "Qora klever",
-  "eps": 177,
+  "eps": 196,
   "ep": 177,
+  "seasons": [
+   170,
+   26
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   170,
+   7
+  ],
   "genres": [
    "Jangari"
   ],
@@ -776,6 +854,18 @@
   "title": "Vanitasning xotiralari",
   "eps": 24,
   "ep": 24,
+  "seasons": [
+   12,
+   12
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   12,
+   12
+  ],
   "genres": [
    "Fantaziya"
   ],
@@ -958,6 +1048,18 @@
   "title": "Birinchi qadam",
   "eps": 101,
   "ep": 101,
+  "seasons": [
+   75,
+   26
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   75,
+   26
+  ],
   "genres": [
    "Sport"
   ],
@@ -1174,6 +1276,21 @@
   "title": "Omadsizning qayta tug'ilishi",
   "eps": 62,
   "ep": 62,
+  "seasons": [
+   23,
+   25,
+   14
+  ],
+  "snum": [
+   1,
+   2,
+   3
+  ],
+  "sup": [
+   23,
+   25,
+   14
+  ],
   "genres": [
    "Isekai"
   ],
@@ -1237,6 +1354,18 @@
   "title": "Koʻk Zindon",
   "eps": 38,
   "ep": 38,
+  "seasons": [
+   24,
+   14
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   24,
+   14
+  ],
   "genres": [
    "Sport"
   ],
@@ -1258,6 +1387,18 @@
   "title": "O'lim kundaligi",
   "eps": 37,
   "ep": 37,
+  "seasons": [
+   26,
+   11
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   26,
+   11
+  ],
   "genres": [
    "Psixologik"
   ],
@@ -1269,6 +1410,18 @@
   "title": "Telba detektiv",
   "eps": 26,
   "ep": 26,
+  "seasons": [
+   13,
+   13
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   13,
+   13
+  ],
   "genres": [
    "Detektiv"
   ],
@@ -1279,6 +1432,18 @@
   "title": "Dragon Raja",
   "eps": 41,
   "ep": 41,
+  "seasons": [
+   17,
+   24
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   17,
+   24
+  ],
   "genres": [
    "Jangari"
   ],
@@ -1290,6 +1455,21 @@
   "title": "Jangchi Baki",
   "eps": 51,
   "ep": 51,
+  "seasons": [
+   12,
+   13,
+   26
+  ],
+  "snum": [
+   1,
+   2,
+   3
+  ],
+  "sup": [
+   12,
+   13,
+   26
+  ],
   "genres": [
    "Jangari"
   ],
@@ -1301,6 +1481,21 @@
   "title": "Record of ragnarok",
   "eps": 42,
   "ep": 42,
+  "seasons": [
+   12,
+   15,
+   15
+  ],
+  "snum": [
+   1,
+   2,
+   3
+  ],
+  "sup": [
+   12,
+   15,
+   15
+  ],
   "genres": [
    "Jangari"
   ],
@@ -1323,6 +1518,18 @@
   "title": "Code Geass",
   "eps": 50,
   "ep": 50,
+  "seasons": [
+   25,
+   25
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   25,
+   25
+  ],
   "genres": [
    "Strategiya"
   ],
@@ -1333,6 +1540,21 @@
   "title": "Josus x Oilasi",
   "eps": 51,
   "ep": 50,
+  "seasons": [
+   25,
+   12,
+   13
+  ],
+  "snum": [
+   1,
+   2,
+   3
+  ],
+  "sup": [
+   25,
+   12,
+   13
+  ],
   "genres": [
    "Komediya"
   ],
@@ -1364,6 +1586,18 @@
   "title": "Soyada ko'tarilish",
   "eps": 32,
   "ep": 32,
+  "seasons": [
+   20,
+   12
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   20,
+   12
+  ],
   "genres": [
    "Jangari"
   ],
@@ -1375,6 +1609,21 @@
   "title": "Jodugarlar Jangi",
   "eps": 60,
   "ep": 59,
+  "seasons": [
+   24,
+   23,
+   12
+  ],
+  "snum": [
+   1,
+   2,
+   3
+  ],
+  "sup": [
+   24,
+   23,
+   12
+  ],
   "genres": [
    "Jangari"
   ],
@@ -1386,6 +1635,18 @@
   "title": "Yolg'izlikda Daraja Ko'tarish",
   "eps": 25,
   "ep": 25,
+  "seasons": [
+   12,
+   13
+  ],
+  "snum": [
+   1,
+   2
+  ],
+  "sup": [
+   12,
+   13
+  ],
   "genres": [
    "Jangari"
   ],
